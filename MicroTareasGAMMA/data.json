@@ -1,0 +1,8 @@
+{
+  "tasks": [],
+  "settings": {
+    "timer_minutes": 5,
+    "sound": true,
+    "dark_mode": false
+  }
+}

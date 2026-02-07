@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"name": "FULLSTACK",
+			"path": "../.."
+		},
+		{
+			"name": "TRABAJO",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"wolf.disableHotModeWarning": true,
+		"cSpell.words": [
+			"buscar"
+		]
+	}
+}
